@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Actividad7</string>
+    <string name="boton1txt">Saludar</string>
+    <string name="boton2txt">No saludar</string>
+    <string name="boton3txt">Saludar a clase</string>
+
+
+
+
+</resources>
